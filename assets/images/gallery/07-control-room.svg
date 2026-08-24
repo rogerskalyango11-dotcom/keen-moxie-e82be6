@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Control panel and metering placeholder image">
+  <rect width="400" height="300" fill="#FFFFFF"/>
+  <rect x="4" y="4" width="392" height="292" fill="none" stroke="#F5F5F5" stroke-width="8"/>
+  <rect x="110" y="90" width="180" height="120" rx="6" fill="#F5F5F5" stroke="#333333" stroke-width="4"/>
+  <circle cx="160" cy="150" r="30" fill="none" stroke="#108D47" stroke-width="5"/>
+  <line x1="160" y1="150" x2="175" y2="130" stroke="#F47A20" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#F47A20">
+    <rect x="220" y="115" width="40" height="12" rx="2"/>
+    <rect x="220" y="135" width="40" height="12" rx="2"/>
+    <rect x="220" y="155" width="24" height="12" rx="2"/>
+  </g>
+</svg>

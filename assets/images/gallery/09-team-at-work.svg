@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Engineering team on site placeholder image">
+  <rect width="400" height="300" fill="#FFFFFF"/>
+  <rect x="4" y="4" width="392" height="292" fill="none" stroke="#F5F5F5" stroke-width="8"/>
+  <g>
+    <circle cx="140" cy="130" r="18" fill="#F47A20"/>
+    <rect x="122" y="150" width="36" height="60" rx="8" fill="#333333"/>
+  </g>
+  <g>
+    <circle cx="200" cy="120" r="18" fill="#108D47"/>
+    <rect x="182" y="140" width="36" height="70" rx="8" fill="#333333"/>
+  </g>
+  <g>
+    <circle cx="260" cy="130" r="18" fill="#F47A20"/>
+    <rect x="242" y="150" width="36" height="60" rx="8" fill="#333333"/>
+  </g>
+  <rect x="60" y="210" width="280" height="6" fill="#F5F5F5" stroke="#333333" stroke-width="1"/>
+</svg>

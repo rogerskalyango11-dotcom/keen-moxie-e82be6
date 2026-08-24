@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Field technician at work placeholder image">
+  <rect width="400" height="300" fill="#FFFFFF"/>
+  <rect x="4" y="4" width="392" height="292" fill="none" stroke="#F5F5F5" stroke-width="8"/>
+  <line x1="150" y1="240" x2="230" y2="80" stroke="#333333" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="185" cy="150" r="16" fill="#F47A20"/>
+  <path d="M185 166 L170 220 M185 166 L205 210" stroke="#333333" stroke-width="6" stroke-linecap="round"/>
+  <path d="M172 180 L150 200 M198 178 L225 165" stroke="#333333" stroke-width="6" stroke-linecap="round"/>
+  <rect x="216" y="150" width="26" height="16" rx="3" fill="#108D47"/>
+</svg>

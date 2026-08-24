@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Industrial electrical panel placeholder image">
+  <rect width="400" height="300" fill="#FFFFFF"/>
+  <rect x="4" y="4" width="392" height="292" fill="none" stroke="#F5F5F5" stroke-width="8"/>
+  <rect x="130" y="70" width="140" height="170" rx="4" fill="#F5F5F5" stroke="#333333" stroke-width="4"/>
+  <g fill="#108D47">
+    <rect x="150" y="90" width="30" height="16" rx="2"/>
+    <rect x="150" y="116" width="30" height="16" rx="2"/>
+    <rect x="150" y="142" width="30" height="16" rx="2"/>
+  </g>
+  <g fill="#F47A20">
+    <circle cx="230" cy="98" r="8"/>
+    <circle cx="230" cy="124" r="8"/>
+    <circle cx="230" cy="150" r="8"/>
+  </g>
+  <line x1="150" y1="180" x2="250" y2="180" stroke="#333333" stroke-width="3"/>
+  <line x1="150" y1="200" x2="250" y2="200" stroke="#333333" stroke-width="3"/>
+</svg>

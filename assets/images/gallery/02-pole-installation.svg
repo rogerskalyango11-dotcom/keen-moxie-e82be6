@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Electrical pole installation placeholder image">
+  <rect width="400" height="300" fill="#FFFFFF"/>
+  <rect x="4" y="4" width="392" height="292" fill="none" stroke="#F5F5F5" stroke-width="8"/>
+  <rect x="195" y="60" width="10" height="180" fill="#333333"/>
+  <rect x="160" y="80" width="80" height="8" fill="#108D47"/>
+  <rect x="170" y="110" width="60" height="8" fill="#108D47"/>
+  <g fill="#F47A20">
+    <circle cx="165" cy="80" r="6"/>
+    <circle cx="235" cy="80" r="6"/>
+    <circle cx="175" cy="110" r="6"/>
+    <circle cx="225" cy="110" r="6"/>
+  </g>
+  <path d="M120 240 Q200 260 280 240" stroke="#333333" stroke-width="4" fill="none"/>
+</svg>

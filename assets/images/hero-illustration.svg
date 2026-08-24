@@ -1,0 +1,70 @@
+<!--
+  PLACEHOLDER HERO IMAGE — original flat-vector illustration built for
+  Kamfed in the brand palette. Swap this file for a real project photo
+  whenever one is available (recommended: a wide, well-lit photo of a
+  substation, transformer install, or field team at work).
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" width="640" height="520" role="img" aria-label="Illustration of an electrical substation and transmission pylon at sunrise">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F5F5F5"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="520" fill="url(#sky)"/>
+
+  <!-- sunrise disc: ties to "Powering Uganda's Future" headline -->
+  <circle cx="470" cy="300" r="90" fill="#F47A20" opacity="0.14"/>
+  <circle cx="470" cy="300" r="46" fill="#F47A20" opacity="0.9"/>
+
+  <!-- ground -->
+  <rect x="0" y="430" width="640" height="90" fill="#333333"/>
+  <rect x="0" y="430" width="640" height="6" fill="#108D47"/>
+
+  <!-- transmission pylon -->
+  <g stroke="#333333" stroke-width="5" fill="none" stroke-linecap="round">
+    <line x1="120" y1="430" x2="70" y2="150"/>
+    <line x1="120" y1="430" x2="170" y2="150"/>
+    <line x1="80" y1="360" x2="160" y2="360"/>
+    <line x1="86" y1="290" x2="154" y2="290"/>
+    <line x1="92" y1="220" x2="148" y2="220"/>
+    <line x1="70" y1="150" x2="170" y2="150"/>
+    <line x1="70" y1="150" x2="160" y2="360"/>
+    <line x1="170" y1="150" x2="80" y2="360"/>
+  </g>
+  <rect x="40" y="140" width="160" height="8" fill="#108D47"/>
+
+  <!-- power lines running to a second pylon off-canvas right -->
+  <g stroke="#333333" stroke-width="3" fill="none" opacity="0.8">
+    <path d="M55 150 C 260 210, 420 210, 620 260"/>
+    <path d="M120 150 C 300 200, 440 200, 620 240"/>
+    <path d="M185 150 C 330 190, 460 190, 620 220"/>
+  </g>
+
+  <!-- transformer / substation unit -->
+  <g transform="translate(300,330)">
+    <rect x="0" y="0" width="150" height="100" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="4"/>
+    <rect x="10" y="10" width="130" height="16" fill="#108D47"/>
+    <!-- radiator fins -->
+    <g stroke="#333333" stroke-width="3">
+      <line x1="20" y1="40" x2="20" y2="90"/>
+      <line x1="34" y1="40" x2="34" y2="90"/>
+      <line x1="48" y1="40" x2="48" y2="90"/>
+      <line x1="62" y1="40" x2="62" y2="90"/>
+    </g>
+    <circle cx="115" cy="65" r="18" fill="none" stroke="#F47A20" stroke-width="4"/>
+    <rect x="105" y="55" width="20" height="20" fill="#F47A20"/>
+  </g>
+
+  <!-- bushing / insulator posts on the substation fence -->
+  <g fill="#F47A20">
+    <rect x="470" y="360" width="10" height="60" rx="3"/>
+    <rect x="500" y="360" width="10" height="60" rx="3"/>
+    <rect x="530" y="360" width="10" height="60" rx="3"/>
+  </g>
+  <rect x="460" y="415" width="90" height="8" fill="#333333"/>
+
+  <!-- perimeter fence line for context -->
+  <line x1="250" y1="430" x2="620" y2="430" stroke="#333333" stroke-width="3" opacity="0.4"/>
+</svg>

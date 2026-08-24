@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Transformer installation placeholder image">
+  <rect width="400" height="300" fill="#FFFFFF"/>
+  <rect x="4" y="4" width="392" height="292" fill="none" stroke="#F5F5F5" stroke-width="8"/>
+  <rect x="130" y="110" width="140" height="100" rx="4" fill="#F5F5F5" stroke="#333333" stroke-width="4"/>
+  <rect x="140" y="122" width="120" height="16" fill="#108D47"/>
+  <g stroke="#333333" stroke-width="3">
+    <line x1="150" y1="150" x2="150" y2="200"/>
+    <line x1="165" y1="150" x2="165" y2="200"/>
+    <line x1="180" y1="150" x2="180" y2="200"/>
+    <line x1="195" y1="150" x2="195" y2="200"/>
+  </g>
+  <circle cx="240" cy="160" r="16" fill="none" stroke="#F47A20" stroke-width="4"/>
+  <line x1="200" y1="110" x2="200" y2="80" stroke="#333333" stroke-width="4"/>
+  <line x1="170" y1="80" x2="230" y2="80" stroke="#333333" stroke-width="4"/>
+  <line x1="170" y1="80" x2="170" y2="65" stroke="#F47A20" stroke-width="4"/>
+  <line x1="230" y1="80" x2="230" y2="65" stroke="#F47A20" stroke-width="4"/>
+</svg>

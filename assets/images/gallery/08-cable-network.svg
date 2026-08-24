@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Cabling and network installation placeholder image">
+  <rect width="400" height="300" fill="#FFFFFF"/>
+  <rect x="4" y="4" width="392" height="292" fill="none" stroke="#F5F5F5" stroke-width="8"/>
+  <g fill="none" stroke-width="4" stroke-linecap="round">
+    <path d="M80 90 C 160 90, 160 150, 240 150 S 320 210, 320 210" stroke="#108D47"/>
+    <path d="M80 130 C 160 130, 160 180, 240 180 S 320 230, 320 230" stroke="#F47A20"/>
+    <path d="M80 170 C 160 170, 160 210, 240 210 S 320 250, 320 250" stroke="#333333"/>
+  </g>
+  <circle cx="80" cy="90" r="6" fill="#108D47"/>
+  <circle cx="80" cy="130" r="6" fill="#F47A20"/>
+  <circle cx="80" cy="170" r="6" fill="#333333"/>
+</svg>

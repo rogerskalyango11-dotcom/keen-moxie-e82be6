@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Substation works placeholder image">
+  <rect width="400" height="300" fill="#FFFFFF"/>
+  <rect x="4" y="4" width="392" height="292" fill="none" stroke="#F5F5F5" stroke-width="8"/>
+  <rect x="60" y="220" width="280" height="8" fill="#333333"/>
+  <g fill="#F47A20">
+    <rect x="90" y="150" width="14" height="70" rx="3"/>
+    <rect x="140" y="150" width="14" height="70" rx="3"/>
+    <rect x="190" y="150" width="14" height="70" rx="3"/>
+    <rect x="240" y="150" width="14" height="70" rx="3"/>
+    <rect x="290" y="150" width="14" height="70" rx="3"/>
+  </g>
+  <line x1="97" y1="150" x2="297" y2="150" stroke="#108D47" stroke-width="4"/>
+  <g stroke="#333333" stroke-width="3">
+    <line x1="97" y1="150" x2="97" y2="110"/>
+    <line x1="200" y1="150" x2="200" y2="90"/>
+    <line x1="297" y1="150" x2="297" y2="110"/>
+  </g>
+</svg>
